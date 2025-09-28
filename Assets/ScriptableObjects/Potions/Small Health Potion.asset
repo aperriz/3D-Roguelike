@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1008fb0efc2af504fa208151276b4e61, type: 3}
+  m_Name: Small Health Potion
+  m_EditorClassIdentifier: 
+  itemName: Small Health Potion
+  itemDescription: A small health potion. Heals 12% of your health.
+  itemLootWeight: 1
+  itemPrefabPath: Items/
+  rarity: 0
+  potionName: Small Health Potion
+  potionDescription: A small health potion. Heals 12% of your health.
+  potionIcon: {fileID: 0}
+  potionPrefabName: SM_Item_Potion_07
+  potionEffects:
+  - value: 12
+    effectType: 1
+    effectName: 
+    duration: 0
+    isRemovable: 0
+    isPermanent: 0
+    buffType: 1
+    buffStatType: 0
+    isPercentage: 1
+    continuousEffect: 0
+    damageType: 0
+    attackType: 0
+    elementalType: 0
+    damageMultiplier: 0
+    damageFlatAddition: 0
+    healMultiplier: 1
+    healFlatAddition: 0

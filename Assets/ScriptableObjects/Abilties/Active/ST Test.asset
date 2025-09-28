@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a18b9db47a037a48932c553a1a86c15, type: 3}
+  m_Name: ST Test
+  m_EditorClassIdentifier: 
+  abilityName: Test
+  targetSelf: 0
+  targetAlly: 0
+  targetEnemy: 1
+  aoe: 0
+  cooldown: 5
+  range: 30
+  effects:
+  - value: 20
+    effectType: 0
+    effectName: 
+    duration: 0
+    isRemovable: 0
+    isPermanent: 0
+    buffType: 0
+    buffStatType: 0
+    isPercentage: 0
+    continuousEffect: 0
+    damageType: 0
+    attackType: 0
+    elementalType: 0
+    damageMultiplier: 1
+    damageFlatAddition: 0
+    healMultiplier: 0
+    healFlatAddition: 0
+  abilityDescription: 
+  tickRate: 0.25
+  lifetime: 1
+  abilityPrefabPath: Player/Impacts/HolyBigExplosion

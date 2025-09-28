@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: 33b5174802fdf46ad8fefeaa1950e44f
+timeCreated: 1488477657
+licenseType: Store
+AudioImporter:
+  serializedVersion: 6
+  defaultSettings:
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  preloadAudioData: 1
+  loadInBackground: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 84560
+  packageName: Medieval Weapons Sound FX
+  packageVersion: 1.0
+  assetPath: Assets/Medieval Weapons Kit Sound FX/Weapon Equiping/Swords/Unsheath_Sword8.wav
+  uploadId: 165516

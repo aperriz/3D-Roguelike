@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a18b9db47a037a48932c553a1a86c15, type: 3}
+  m_Name: Paladin Ability
+  m_EditorClassIdentifier: 
+  abilityName: Holy Aura
+  targetSelf: 1
+  targetAlly: 1
+  targetEnemy: 0
+  cooldown: 90
+  range: 20
+  effects:
+  - value: 3
+    effectType: 2
+    effectName: Paladin's Blessing
+    duration: 1
+    isRemovable: 0
+    isPermanent: 0
+    buffType: 0
+    buffStatType: 3
+    isPercentage: 0
+    continuousEffect: 0
+    damageType: 1
+    attackType: 0
+    elementalType: 3
+    damageMultiplier: 1
+    damageFlatAddition: 0
+    healMultiplier: 5
+    healFlatAddition: 0
+  abilityDescription: 
+  tickRate: 0.4
+  lifetime: 30
+  abilityPrefabPath: Player/Abilities/AOE/PaladinAura
+  isAura: 1
+  goesOnSelf: 1
+  goesOnAlly: 0
+  goesOnEnemy: 0
+  aoe: 0

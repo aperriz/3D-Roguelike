@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d00d18720340234cab87d4ae3602eb1, type: 3}
+  m_Name: Large_room
+  m_EditorClassIdentifier: 
+  xSize: 2
+  ySize: 2
+  minPosition: {x: 2, y: 2}
+  maxPosition: {x: 5, y: 5}
+  obligatory: 0
+  roomPrefab: {fileID: 1244239424847523677, guid: e222030acbf55f34c98953f26bbc5938, type: 3}
+  maxEnemyWeight: 1
+  maxItemWeight: 1
+  roomWeight: 1

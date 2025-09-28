@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c84fb14c41eb72943a6348dac5ab272a, type: 3}
+  m_Name: Paladin T5 Hammer
+  m_EditorClassIdentifier: 
+  itemName: 
+  itemDescription: 
+  itemLootWeight: 0
+  itemPrefabPath: Items/
+  rarity: 2
+  weaponName: Valkyrie's fall
+  weaponDescription: A hammer forged during the war of gods
+  weaponPrefabPath: Weapons/Paladin/PP_Theme_08_Hammer_003
+  isTwoHanded: 0
+  attack: {fileID: 11400000, guid: ede4f0c508555470b9d1d1ffbf62dc22, type: 2}
+  Ability: {fileID: 0}
+  weaponId: 7
+  animationSpeedMultiplier: 1
+  attackTrigger:
+    needsActionID: 1
+    needsWeaponID: 1
+    needsRightHand: 1
+    needsLeftHand: 0
+    needsSide: 1
+    needsTriggerID: 1
+    actionID: 4
+    weaponID: 7
+    rightSide: 11
+    leftSide: 0
+    side: 2
+    triggerID: 4
+    looping: 0
+    animationClips:
+    - {fileID: 7400000, guid: 9e5d42c64f4181e4e92729d62fa2d0fd, type: 3}
+  weaponAbilityTrigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  classes: 04
+  verticalOffset: 0

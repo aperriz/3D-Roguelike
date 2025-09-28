@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa756f72258cc9d468effbbd6cba19ea, type: 3}
+  m_Name: Paladin_Armor
+  m_EditorClassIdentifier: 
+  headCoveringName: 
+  hairName: 
+  headAttatchmentName: Chr_HelmetAttachment_11
+  chestAttatchmentName: 
+  backAttatchmentName: Chr_BackAttachment_05
+  sholderAttatchementRightName: Chr_ShoulderAttachRight_01
+  sholderAttatchementLeftName: Chr_ShoulderAttachLeft_01
+  elbowAttachmentRightName: Chr_ElbowAttachRight_04
+  elbowAttachmentLeftName: Chr_ElbowAttachLeft_04
+  hipsAttatchmentName: 
+  kneeAttachmentRightName: Chr_KneeAttachRight_03
+  kneeAttachmentLeftName: Chr_KneeAttachLeft_03
+  extraAttachmentName: 
+  headAllElementsName: 
+  headNoElementsName: Chr_Head_No_Elements_Male_06
+  eyebrowName: 
+  facialHairName: 
+  torsoName: Chr_Torso_Male_23
+  arm_Upper_RightName: Chr_ArmUpperRight_Male_12
+  arm_Upper_LeftName: Chr_ArmUpperLeft_Male_12
+  arm_Lower_RightName: Chr_ArmLowerRight_Male_15
+  arm_Lower_LeftName: Chr_ArmLowerLeft_Male_15
+  hand_RightName: Chr_HandRight_Male_01
+  hand_LeftName: Chr_HandLeft_Male_01
+  hipsName: Chr_Hips_Male_22
+  leg_RightName: Chr_LegRight_Male_12
+  leg_LeftName: Chr_LegLeft_Male_12

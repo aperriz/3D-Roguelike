@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: 8e902fa5b690a42f993fefc7211931bb
+timeCreated: 1488477661
+licenseType: Store
+AudioImporter:
+  serializedVersion: 6
+  defaultSettings:
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  preloadAudioData: 1
+  loadInBackground: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 84560
+  packageName: Medieval Weapons Sound FX
+  packageVersion: 1.0
+  assetPath: Assets/Medieval Weapons Kit Sound FX/Weapon Equiping/Blades/Weapons_Blade_Sheathing1.wav
+  uploadId: 165516

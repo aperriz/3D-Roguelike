@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 2c0e8da4f0b57b84c8ea6954a6d7bfde
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - humanAvatar: {fileID: 9000000, guid: 9ad76de1617627d45ba4fa8ddf255af4, type: 3}
+  - brAvatar: {fileID: 9000000, guid: 792e61d487156d94db0fd45793a62d76, type: 3}
+  - mageMesh_m: {fileID: 4300002, guid: 9ad76de1617627d45ba4fa8ddf255af4, type: 3}
+  - warriorMesh_m: {fileID: 4300012, guid: 9ad76de1617627d45ba4fa8ddf255af4, type: 3}
+  - paladinMesh_m: {fileID: 4300002, guid: 792e61d487156d94db0fd45793a62d76, type: 3}
+  - clericMesh_m: {fileID: 4300008, guid: 792e61d487156d94db0fd45793a62d76, type: 3}
+  - rogueMesh_m: {fileID: 4300010, guid: 9ad76de1617627d45ba4fa8ddf255af4, type: 3}
+  - mageMesh_f: {fileID: 4300000, guid: 9ad76de1617627d45ba4fa8ddf255af4, type: 3}
+  - warriorMesh_f: {fileID: 4300004, guid: 9ad76de1617627d45ba4fa8ddf255af4, type: 3}
+  - paladinMesh_f: {fileID: 4300014, guid: 792e61d487156d94db0fd45793a62d76, type: 3}
+  - clericMesh_f: {fileID: 4300006, guid: 792e61d487156d94db0fd45793a62d76, type: 3}
+  - rogueMesh_f: {fileID: 4300006, guid: 9ad76de1617627d45ba4fa8ddf255af4, type: 3}
+  - styleText: {instanceID: 0}
+  - classText: {instanceID: 0}
+  - genderText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

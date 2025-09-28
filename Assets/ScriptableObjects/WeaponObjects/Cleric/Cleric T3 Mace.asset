@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c84fb14c41eb72943a6348dac5ab272a, type: 3}
+  m_Name: Cleric T3 Mace
+  m_EditorClassIdentifier: 
+  itemName: 
+  itemDescription: 
+  itemLootWeight: 0
+  itemPrefab: {fileID: 6177716617990743210, guid: 20e7a3588c78de34d86c11f54e72f1fa, type: 3}
+  rarity: 1
+  weaponName: Mourning Star
+  weaponDescription: Gooood Morning, Vietnam!
+  weaponPrefabPath: Weapons/Cleric/PP_Theme_01_Mace_003
+  isTwoHanded: 0
+  attack: {fileID: 11400000, guid: 0b1eb0e341df80541bf6dd3d5c5440ac, type: 2}
+  Ability1: {fileID: 0}
+  Ability2: {fileID: 0}
+  Ability3: {fileID: 0}
+  weaponId: 7
+  attackTrigger:
+    needsActionID: 1
+    needsWeaponID: 1
+    needsRightHand: 1
+    needsLeftHand: 0
+    needsSide: 1
+    needsTriggerID: 1
+    actionID: 4
+    weaponID: 7
+    rightSide: 11
+    leftSide: 0
+    side: 2
+    triggerID: 4
+    looping: 0
+    animationClips:
+    - {fileID: 7400000, guid: 9e5d42c64f4181e4e92729d62fa2d0fd, type: 3}
+  ability1Trigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  ability2Trigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  ability3Trigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  classes: 03

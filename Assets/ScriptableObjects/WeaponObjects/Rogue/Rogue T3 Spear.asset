@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c84fb14c41eb72943a6348dac5ab272a, type: 3}
+  m_Name: Rogue T3 Spear
+  m_EditorClassIdentifier: 
+  itemName: 
+  itemDescription: 
+  itemLootWeight: 0
+  itemPrefabPath: Items/
+  rarity: 1
+  weaponName: "Footman\u2019s Lance"
+  weaponDescription: 'Balanced for infantry use: a stout oak haft and a broad, durable
+    blade capable of piercing light armor.'
+  weaponPrefabPath: Weapons/Rogue/PP_Theme_03_Spear_003
+  isTwoHanded: 0
+  attack: {fileID: 11400000, guid: 30d4223fdb4224ebfa85ff1c2c03e43d, type: 2}
+  activeAbility: {fileID: 0}
+  weaponId: 7
+  animationSpeedMultiplier: 1
+  attackTrigger:
+    needsActionID: 1
+    needsWeaponID: 1
+    needsRightHand: 1
+    needsLeftHand: 0
+    needsSide: 1
+    needsTriggerID: 1
+    actionID: 1
+    weaponID: 7
+    rightSide: 19
+    leftSide: 0
+    side: 2
+    triggerID: 4
+    looping: 0
+    animationClips:
+    - {fileID: 7400000, guid: 96f8270c0e4678d4580d41b43babe823, type: 3}
+  weaponAbilityTrigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  classes: 02
+  verticalOffset: 0

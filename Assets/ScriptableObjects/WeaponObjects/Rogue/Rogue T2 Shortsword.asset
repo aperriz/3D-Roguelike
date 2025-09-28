@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c84fb14c41eb72943a6348dac5ab272a, type: 3}
+  m_Name: Rogue T2 Shortsword
+  m_EditorClassIdentifier: 
+  itemName: 
+  itemDescription: 
+  itemLootWeight: 0
+  itemPrefabPath: Items/
+  rarity: 0
+  weaponName: Cutlass
+  weaponDescription: A swift, curved single-edged blade
+  weaponPrefabPath: Weapons/Rogue/PP_Theme_01_Sword_One-Handed_003
+  isTwoHanded: 0
+  attack: {fileID: 11400000, guid: 2da7570b92f8544f0b0193c5f6927380, type: 2}
+  Ability1: {fileID: 0}
+  Ability2: {fileID: 0}
+  Ability3: {fileID: 0}
+  weaponId: 7
+  attackTrigger:
+    needsActionID: 1
+    needsWeaponID: 1
+    needsRightHand: 1
+    needsLeftHand: 0
+    needsSide: 1
+    needsTriggerID: 1
+    actionID: 10
+    weaponID: 7
+    rightSide: 9
+    leftSide: 0
+    side: 2
+    triggerID: 4
+    looping: 0
+    animationClips:
+    - {fileID: 7400000, guid: 475796453e56ae447b098689c94bcfb5, type: 3}
+  ability1Trigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  ability2Trigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  ability3Trigger:
+    needsActionID: 0
+    needsWeaponID: 0
+    needsRightHand: 0
+    needsLeftHand: 0
+    needsSide: 0
+    needsTriggerID: 0
+    actionID: 0
+    weaponID: 0
+    rightSide: 0
+    leftSide: 0
+    side: 0
+    triggerID: 0
+    looping: 0
+    animationClips: []
+  classes: 02

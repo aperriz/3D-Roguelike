@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7886967097346883510
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2560852881547637317}
+  - component: {fileID: 8791215811258719370}
+  - component: {fileID: -310243339444094474}
+  - component: {fileID: -658220704839244957}
+  - component: {fileID: 1499987020572093945}
+  m_Layer: 0
+  m_Name: Generator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2560852881547637317
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7886967097346883510}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8791215811258719370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7886967097346883510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc91cc4deb4250c4bac331a5b5d706be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  size: {x: 6, y: 6}
+  startPos: 0
+  rooms:
+  - folderName: Default_Room
+    minPosition: {x: 0, y: 0}
+    maxPosition: {x: 0, y: 0}
+    roomSize: {x: 21.25, y: 21.25}
+    obligatory: 0
+    hideFromInitialGeneration: 1
+  - folderName: Starting_Room
+    minPosition: {x: 0, y: 0}
+    maxPosition: {x: 0, y: 0}
+    roomSize: {x: 21.25, y: 21.25}
+    obligatory: 1
+    hideFromInitialGeneration: 0
+  - folderName: Normal_Rooms
+    minPosition: {x: 0, y: 0}
+    maxPosition: {x: 6, y: 6}
+    roomSize: {x: 21.25, y: 21.25}
+    obligatory: 0
+    hideFromInitialGeneration: 0
+  - folderName: Special_Rooms
+    minPosition: {x: 0, y: 0}
+    maxPosition: {x: 0, y: 0}
+    roomSize: {x: 21.25, y: 21.25}
+    obligatory: 0
+    hideFromInitialGeneration: 1
+  - folderName: Boss_Rooms
+    minPosition: {x: 0, y: 0}
+    maxPosition: {x: 0, y: 0}
+    roomSize: {x: 21.25, y: 21.25}
+    obligatory: 1
+    hideFromInitialGeneration: 1
+  - folderName: Large_Rooms
+    minPosition: {x: 0, y: 0}
+    maxPosition: {x: 0, y: 0}
+    roomSize: {x: 42.5, y: 42.5}
+    obligatory: 0
+    hideFromInitialGeneration: 1
+  - folderName: Fairy_Rooms
+    minPosition: {x: 0, y: 0}
+    maxPosition: {x: 0, y: 0}
+    roomSize: {x: 21.25, y: 21.25}
+    obligatory: 1
+    hideFromInitialGeneration: 1
+  offset: {x: 21.25, y: 21.25}
+  roomsObject: {fileID: 0}
+  dungeonGeneratedEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8791215811258719370}
+        m_TargetAssemblyTypeName: DungeonGenerator, Assembly-CSharp
+        m_MethodName: SpawnEnemies
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  es: {fileID: 1499987020572093945}
+--- !u!114 &-310243339444094474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7886967097346883510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b91ecbcc199f4492b9a91e820070131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sceneId: 0
+  _assetId: 365941539
+  serverOnly: 0
+  visibility: 0
+  hasSpawned: 0
+--- !u!114 &-658220704839244957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7886967097346883510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ff3ba0becae47b8b9381191598957c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  target: {fileID: 2560852881547637317}
+  syncPosition: 1
+  syncRotation: 1
+  syncScale: 0
+  onlySyncOnChange: 1
+  compressRotation: 1
+  interpolatePosition: 0
+  interpolateRotation: 0
+  interpolateScale: 0
+  coordinateSpace: 0
+  timelineOffset: 1
+  showGizmos: 0
+  showOverlay: 0
+  overlayColor: {r: 0, g: 0, b: 0, a: 0.5}
+  onlySyncOnChangeCorrectionMultiplier: 2
+  rotationSensitivity: 0.01
+  positionPrecision: 0.01
+  scalePrecision: 0.01
+--- !u!114 &1499987020572093945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7886967097346883510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd0488f506ded748bd20a5680d489e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  possibleEnemies: []
+  baseSpawnWeight: 3
+  navMeshSurface: {fileID: 0}

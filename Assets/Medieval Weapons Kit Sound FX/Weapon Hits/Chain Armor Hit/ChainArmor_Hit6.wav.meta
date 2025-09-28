@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: 7d04b0b2bf41f4f75a594ace881e3a54
+timeCreated: 1488477671
+licenseType: Store
+AudioImporter:
+  serializedVersion: 6
+  defaultSettings:
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  preloadAudioData: 1
+  loadInBackground: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 84560
+  packageName: Medieval Weapons Sound FX
+  packageVersion: 1.0
+  assetPath: Assets/Medieval Weapons Kit Sound FX/Weapon Hits/Chain Armor Hit/ChainArmor_Hit6.wav
+  uploadId: 165516

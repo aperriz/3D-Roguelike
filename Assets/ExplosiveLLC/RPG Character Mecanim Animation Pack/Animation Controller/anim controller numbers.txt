@@ -1,0 +1,56 @@
+Moving bool
+sprint bool
+
+can't attack while moving
+
+Weapon numbers:
+0 - unarmed
+1 - 2h sword
+2 - 2h spear
+3 - 2h axe
+4 - bow
+5 - crossbow
+6 - 2h staff
+7 - armed
+8 -
+9 -
+10 -
+11 -
+12 -
+13 -
+14 -
+15 -
+16 -
+17 -
+18 - rifle
+
+Trigger numbers:
+1 - alert
+2 - pickup/stand up/lay down/get up
+3 - ladder
+4 - attacks
+5 - kicks
+6 - dual attack (always armed tree)
+7 - attack ability
+8 - Special attacks
+9 -
+10 - buff/summon
+11 - ends loops - doesnt need trigger set
+12 - get hit
+13 - roll
+14 - turn
+15 - sheath
+16 - unsheath
+17 - dodge
+18 - jump
+19 - block
+20 - death
+21 - revive
+22 - sit
+23 - swim
+24 -
+25 - movement/idle
+26 - knockback
+27 - knockdown
+28 - dive roll
+29 - crawl

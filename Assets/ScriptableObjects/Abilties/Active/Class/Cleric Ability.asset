@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a18b9db47a037a48932c553a1a86c15, type: 3}
+  m_Name: Cleric Ability
+  m_EditorClassIdentifier: 
+  abilityName: Healing Aura
+  targetSelf: 1
+  targetAlly: 1
+  targetEnemy: 0
+  cooldown: 120
+  range: 10
+  effects:
+  - value: 1
+    effectType: 1
+    effectName: Greater Heal
+    duration: 15
+    isRemovable: 0
+    isPermanent: 0
+    buffType: 0
+    buffStatType: 5
+    isPercentage: 0
+    continuousEffect: 0
+    damageType: 0
+    attackType: 0
+    elementalType: 0
+    damageMultiplier: 0
+    damageFlatAddition: 0
+    healMultiplier: 1
+    healFlatAddition: 0
+  abilityDescription: Heal allies in an area around you!
+  tickRate: 0.25
+  lifetime: 15
+  abilityPrefabPath: Player/Abilities/AOE/ClericAura
+  isAura: 1
+  goesOnSelf: 1
+  goesOnAlly: 0
+  goesOnEnemy: 0
+  aoe: 0

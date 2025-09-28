@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1713203451549729231
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3564638214574068281}
+  - component: {fileID: 5131454807939690981}
+  - component: {fileID: 2351975051184345966}
+  - component: {fileID: 8439231579557958455}
+  - component: {fileID: -6385609422085966526}
+  - component: {fileID: -5598885868597634614}
+  - component: {fileID: -8757467641229689975}
+  m_Layer: 0
+  m_Name: PP_Theme_03_Mace_006
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3564638214574068281
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713203451549729231}
+  serializedVersion: 2
+  m_LocalRotation: {x: 1.415534e-14, y: 2.1792459e-17, z: 5.2382976e-10, w: 1}
+  m_LocalPosition: {x: -8.61, y: -0.8459209, z: -8.713154e-10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &5131454807939690981
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713203451549729231}
+  m_Mesh: {fileID: -7759571723468925833, guid: 25b9d2d7cd7fbdd4aae6e670125e0ca9, type: 3}
+--- !u!23 &2351975051184345966
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713203451549729231}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 1ed5c689ba8eacc4c8e9d3b8ba968880, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &8439231579557958455
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713203451549729231}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7759571723468925833, guid: 25b9d2d7cd7fbdd4aae6e670125e0ca9, type: 3}
+--- !u!114 &-6385609422085966526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713203451549729231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b91ecbcc199f4492b9a91e820070131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sceneId: 0
+  _assetId: 4072580839
+  serverOnly: 0
+  visibility: 0
+  hasSpawned: 0
+--- !u!54 &-5598885868597634614
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713203451549729231}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 126
+  m_CollisionDetection: 0
+--- !u!114 &-8757467641229689975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713203451549729231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a514a4b3077e2f40b7ad20d1bfaed45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stats: {fileID: 11400000, guid: 3303d262560a84cbb9dc7b4df1da45bd, type: 2}
+  affectedColliders: []
+  playerObject: {fileID: 0}
+  player: {fileID: 0}
+  attackSounds:
+  - {fileID: 8300000, guid: f48c14b947cf14c5688c8929ce85e6bb, type: 3}
+  - {fileID: 8300000, guid: 7e68bb71cf8df4d80ba58d9e72468ab6, type: 3}
+  - {fileID: 8300000, guid: 7a9a3a4ee9736429a96f901195828e4f, type: 3}
+  fleshImpactSounds:
+  - {fileID: 8300000, guid: a3ef639d87199443eb7a14bbabba7acb, type: 3}
+  - {fileID: 8300000, guid: 852ef27ec1f8f423c8a33fe34a6c77f5, type: 3}
+  - {fileID: 8300000, guid: 5670428e78e9047d2bd954d54d3eda7f, type: 3}
+  - {fileID: 8300000, guid: fa17fbdb5b1ad47ed96953698da45a9d, type: 3}
+  stoneImpactSounds:
+  - {fileID: 8300000, guid: df9dbe03d89a448229d64d6e7187e16a, type: 3}
+  - {fileID: 8300000, guid: bbb25d6dfbe6549e5afa112d79f66196, type: 3}
+  - {fileID: 8300000, guid: b5a94b46759fd422fb2068db643979fc, type: 3}
+  - {fileID: 8300000, guid: 924158cb37524457a991184b864e8adc, type: 3}
+  - {fileID: 8300000, guid: eb8e8b0de0d164bbbb4f03288a8bd69b, type: 3}

@@ -1,0 +1,1058 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_GUID: b7eb69d999f2e12498d00fd304917d0d
+  m_SerializeEntries:
+  - m_GUID: 00aa2b1b9c64a684b964e75023f1a379
+    m_Address: Assets/ScriptableObjects/Potions/Attack Speed Potion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PotionSO
+    - loot
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 011e7366e22ad4524ac91b90771ced14
+    m_Address: Mage T5 Skull Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 018266299731fa049b0a12186e32b23e
+    m_Address: Paladin T2 Ice Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 026f2f41c415a074f8dca8f3ff00485f
+    m_Address: Cleric T2 Ice Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 031bbb98a7e1a3c4684afe0c45789da8
+    m_Address: Assets/Action RPG Music 1.6/BGM07battle1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03578fe439988264988e85d71adf6d3f
+    m_Address: Warrior T2 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03bb8543665e14c4abf7872e23ebeccd
+    m_Address: Warrior T5 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03eb254be55316240929244bd19caa02
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_03.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0456542eaaf1f477e8112d08d5677936
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Swoosh/Blades Swoosh/Blade_MedSwoosh2.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BladeSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 069ecc03d948f4d5db16e74a493ad5f0
+    m_Address: Rogue T7 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06f64fe9e1215454cba0c1bd6c10aa20
+    m_Address: Mage T2 Ice Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0810477108d1c486d9421fe58013cfad
+    m_Address: Rogue T5 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a9baf953df9442f2b3a6f09786e81fe
+    m_Address: Rogue T7 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1091a3a2e63506b4eb34a46ff1262851
+    m_Address: Assets/ScriptableObjects/Potions/Damage Potion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PotionSO
+    - loot
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12829f7fba1274056b991f22b8039cdd
+    m_Address: Rogue T1 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1320002a198c44b31bbc97b2e90f6283
+    m_Address: Warrior T6 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1464cd594aa7e414888b41d104906f24
+    m_Address: Rogue T2 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14ded7586dd424fb4978574f61f4deb5
+    m_Address: Rogue T1 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1769d9110d39bc5408efce77015004bb
+    m_Address: Assets/ScriptableObjects/Potions/Health Potion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PotionSO
+    - loot
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19ba1f60142674ff9a278aa20d706d4a
+    m_Address: Mage T5 Fire Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a8c1890276928e4d820e9d96fb3b75b
+    m_Address: Enemies/Mage Skeleton
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b18e678e3b91f54fa2636906f781cd8
+    m_Address: Assets/Polygon Arsenal/Prefabs/Interactive/Loot/LootRay/LootRayWhite.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lootBeam
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d301808eedf14448a638f8e648eef2d
+    m_Address: Mage T2 Lightning Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20fd145b73f8d4016978a71382dec49b
+    m_Address: Paladin T8 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2120e9b51c90884429547d26064720c1
+    m_Address: Assets/Resources_moved/World/Pickup Item.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pickup
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22bdf0ed21f7443a5b4533292644e76d
+    m_Address: Rogue T6 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 258725013aa0b4fb4a86ccc91941e8ed
+    m_Address: Paladin T2 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 26e8dd0715582124cb1aba3723cc2b9b
+    m_Address: Assets/SFX/Steps/Step (stone) 2.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Footsteps
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2cd5b896b282340ceabb9b293c77d54d
+    m_Address: Cleric T5 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2dfd9fcb84eca4c34bd0b6bdee826893
+    m_Address: Rogue T6 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f77f74cb059740b8823448d93367aed
+    m_Address: Mage T3 Skull Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 302bba19b543c46999a3a226db0871f9
+    m_Address: Cleric T2 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 319c388ef8b8845ab8dd590318882c28
+    m_Address: Paladin T6 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31b865cd7d72e4608adc3a27ecd5f5fb
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Swoosh/Blades Swoosh/Blade_MedSwoosh4.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BladeSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b55f40146baf4422be48366bea3df26
+    m_Address: Warrior T7 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b97cfd85d4324193bbc05717c914306
+    m_Address: Cleric T7 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c79e3acb13798a48955787b680a9c84
+    m_Address: Assets/SFX/Steps/Step (stone) 4.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Footsteps
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ce5218d53cf12a458e4e9243c628289
+    m_Address: Warrior T2 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d46dd40c8a0b11449b521ae928abf22
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_04.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d9d32898252441ae93fb9dd76a3d22d
+    m_Address: Mage T2 Fire Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ecd2fd629479b147a201300bfddd022
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_07.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ed0cdfa411874ca7b491d1d250f213b
+    m_Address: Rogue T2 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 455ef62057d4f6a4fae0d24da1c13286
+    m_Address: Enemies/Melee Skeleton
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4755f4cae7ce47f47a9353c5fd471fae
+    m_Address: Paladin T3 Ice Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4958d2f6f4929994c86ada6f01e119c0
+    m_Address: Enemies/Goblin
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bbe25adf42b181429de8d1b10545e99
+    m_Address: Warrior T1 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d06e49c6e1b24f318ad45139d58f79c
+    m_Address: Mage T5 Lightning Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e931ea04d20847b3a4c4c9ea324370c
+    m_Address: Rogue T4 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f7dfe1a177f846f8a85152ba6be2711
+    m_Address: Mage T1 Fire Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 500dfc6a8f22044218e2839aea814ad4
+    m_Address: Rogue T7 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 528a7360b7d1e084bb5eec0b9b8ee839
+    m_Address: Warrior T1 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55a8119e3339ec342a7b18895e807ce8
+    m_Address: Assets/SFX/Steps/Step (stone) 3.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Footsteps
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5670428e78e9047d2bd954d54d3eda7f
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Hits/SkinHit/Skin_Hit3.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - HitSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56f94812f0de6e8438d73fb6b877a7ae
+    m_Address: Assets/Resources_moved/Enemies/Goblin Shaman.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5775b60374354420c9dd68cf5109397a
+    m_Address: Rogue T8 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5911ae0ac5c41d6488c95671d2ae3fcb
+    m_Address: Paladin T2 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e1e8a728c5d2486e963b3a79059ca19
+    m_Address: Mage T4 Skull Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e662c0a731c48047a2da679ac888605
+    m_Address: Assets/Polygon Arsenal/Prefabs/Interactive/Loot/LootRay/LootRayGreen.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lootBeam
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ece7ac8e175849c5bf91664f279c3c3
+    m_Address: Cleric T1 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f83ad75e47c04472a965890b92fbac9
+    m_Address: Cleric T6 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 610dc24bdb19940f68c66f27d87cb6bd
+    m_Address: Mage T4 Fire Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 615360255ec8e47e4a26fa43c2992945
+    m_Address: Rogue T6 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 646a1e440e08cad47a7f0d73fb699ea7
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_08.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65decd39da9d69243b7111798e0be01c
+    m_Address: Warrior T3 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6702697251e6c437c9d31833a08e4686
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Swoosh/Blades Swoosh/Blade_MedSwoosh3.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BladeSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a644a9f97a0a864b8360def9547e6f1
+    m_Address: Assets/Polygon Arsenal/Prefabs/Interactive/Loot/LootRay/LootRayPurple.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lootBeam
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b24fcfe470b34041bd01417a9efe7c4
+    m_Address: Cleric T1 Ice Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e00323df0ce1ee4e8279032835ba3e8
+    m_Address: Assets/Action RPG Music 1.6/BGM12dungeon1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e03881b02da04daea46933809423a1a
+    m_Address: Rogue T8 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f38157859b464a5f8aa96a8678eb45e
+    m_Address: Mage T1 Skull Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f8c1d8ec3b684e07ad6c859a09b269e
+    m_Address: Cleric T6 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70f6963c98d6a461db9cbfac3fdd6c89
+    m_Address: Warrior T7 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 718f025779715b842b882fa03cc33d52
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_05.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72a087df00c72fe4ab9ae6339e5550db
+    m_Address: Assets/ScriptableObjects/Potions/Armor Potion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PotionSO
+    - loot
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76d9870462b294633a9477425ea56c0e
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Swoosh/Blades Swoosh/Blade_MedSwoosh1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BladeSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 771ec9f51a7874fdba41190fd8a5442a
+    m_Address: Rogue T5 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77306e1a9f90f4ebb9cffbe24091c5a3
+    m_Address: Rogue T8 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a1a4cfab1f432e4c959f48188934d4d
+    m_Address: Assets/SFX/Steps/Step (stone) 1.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Footsteps
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c7cbba893c3d4a58a1ed0e76dfa068c
+    m_Address: Mage T1 Ice Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ca2f56faa8e10b4190563157fedf805
+    m_Address: Paladin T1 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d8089fe98b97400c9ea63054460c70d
+    m_Address: Paladin T4 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ea7a3636bba6c847831a5e6b95ca193
+    m_Address: Assets/Action RPG Music 1.6/BGM07battle3.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80916d889c0ab4e58b8c95c1d746973e
+    m_Address: Paladin T4 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8275b6a22e20c45869698e567dd7defc
+    m_Address: Rogue T4 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 830ee3369e34e5043bb843c4ab5ac143
+    m_Address: Assets/Resources_moved/Enemies/Rock Golem.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 852ef27ec1f8f423c8a33fe34a6c77f5
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Hits/SkinHit/Skin_Hit2.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - HitSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86b49a064925d40c4967fa9a498f2f30
+    m_Address: Mage T3 Lightning Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8717d7faa2a29472db4425971b4e3284
+    m_Address: Mage T4 Ice Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8983176a2378e0e469bd640460d1b095
+    m_Address: Assets/Resources_moved/Enemies/Wraith.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8aa025478d53e8148a38476a1533037c
+    m_Address: Cleric T3 Ice Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ddb108a427af406cbb21fde40f59be7
+    m_Address: Rogue T3 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f2fe3247517a4f29a88ea1a82412474
+    m_Address: Warrior T4 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f5dbc241f065a445a3e2fa71b88ce1a
+    m_Address: Rogue T1 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f617b4d39617447db27b32aeb289baa
+    m_Address: Rogue T2 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9139dd2e9defe4dfb952a444e1a7cc38
+    m_Address: Cleric T4 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91ce00d59f988f348846f2db49079743
+    m_Address: Assets/ScriptableObjects/Potions/Small Health Potion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PotionSO
+    - loot
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 973e05b9f0f54c340a1c4591b29e5f39
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_09.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98960ce42109c40869aeb95faa2181e9
+    m_Address: Rogue T3 Spear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9cb8e47c11a8742b38d08bdad5316ce7
+    m_Address: Mage T2 Skull Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d167349601d44687bdbfb64d60087f6
+    m_Address: Paladin T6 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e59532414a5dfd46a0a03f16ec8a807
+    m_Address: Cleric T1 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a27530515a67143518d09210f759d800
+    m_Address: Paladin T5 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3ef639d87199443eb7a14bbabba7acb
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Hits/SkinHit/Skin_Hit1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - HitSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a53552283baba614bbce86fc03f02da9
+    m_Address: Enemies/Goblin Warrior
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a93d8c746b15948acaae814c8c83a931
+    m_Address: Paladin T7 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa7a447be4bc44f1ea7be19f6869d601
+    m_Address: Cleric T4 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab45b02c54c01e84792c8782c50c094b
+    m_Address: Cleric T3 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abfb768e1867a4f57a6ee7d83768de3c
+    m_Address: Rogue T5 Dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae408248482234a87a3b8248ecbdbf41
+    m_Address: Cleric T5 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0f59c64506314b6eaab297a3768f800
+    m_Address: Rogue T3 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3e7e068f61b05b43b8defa9dcbbe5ed
+    m_Address: Assets/Action RPG Music 1.6/BGM00hero.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7af7ea22db9143e1b5e8dfda892b271
+    m_Address: Rogue T4 Shortsword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7f0206bf99434dcd9cc5d29dc51349b
+    m_Address: Mage T5 Ice Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8f288cfe588c034a85fd26992a3715d
+    m_Address: Warrior T4 Ice Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba0fcbf5ce3664e00a84d95b15e72123
+    m_Address: Cleric T7 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba2420ecc87544efc9e9e0b887495440
+    m_Address: Paladin T1 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb6f6b139d42b4745be0b8f605709c64
+    m_Address: Assets/Polygon Arsenal/Prefabs/Interactive/Loot/LootRay/LootRayBlue.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lootBeam
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0391bc2170c2054ebb26f1f425004b4
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_06.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c091f82a317088547b1e89353eb32e51
+    m_Address: Assets/Action RPG Music 1.6/BGM07battle4.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0dceff372b3d5342b7d9e308f3017a2
+    m_Address: Warrior T3 Ice Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c10f40030356ff94390cf324ae13e74d
+    m_Address: Mage T1 Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2f2f897deba66d489b8a95fee2470ea
+    m_Address: Cleric T2 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c341d70d4dd30454881fcc7fa6d0baa4
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_01.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9561c9c61da440799554ffa3f0a0869
+    m_Address: Warrior T6 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9ddd59d7f4e88a4582b05c4ac4c0a8e
+    m_Address: Assets/Polygon Arsenal/Prefabs/Interactive/Loot/LootRay/LootRayYellow.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lootBeam
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb4d7891c74bb4d06810881f5812a13b
+    m_Address: Cleric T8 Mace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cccee2e16f2c6bf4eb5c366b251224a8
+    m_Address: Assets/Resources_moved/Enemies/Skeleton Knight.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cef1c9cea122aee49a9a2679649c9f19
+    m_Address: Assets/ScriptableObjects/Potions/Speed Potion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PotionSO
+    - loot
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d13676dbc5ff65f4ba394f0ee97fdf40
+    m_Address: Paladin T3 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d140b597560e64879abf9617b771f4a0
+    m_Address: Mage T1 Lightning Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d234a3fc0ef614b4d96e857606c9edfc
+    m_Address: Warrior T1 Ice Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3136dddcc0024937967bdb37bc61727
+    m_Address: Warrior T5 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4574d65a4f31f54e997ecccc7ffb44f
+    m_Address: Assets/Action RPG Music 1.6/BGM07battle2.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d49fa73d8420745ffa580d49617520b5
+    m_Address: Warrior T8 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d510a01a01abc4478a782c8772b5a342
+    m_Address: Paladin T7 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5a3c0ee4700a2e4d97b9f590efa0fb0
+    m_Address: Assets/Resources_moved/Enemies/Goblin WarChief.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d971a2d173b1d324199cc4b621e3ae3c
+    m_Address: Assets/Action RPG Music 1.6/BGM13dungeon2.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db60955a59736ed46893561fa7168e6b
+    m_Address: Assets/ScriptableObjects/Potions/Large Health Potion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PotionSO
+    - loot
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd69b3bcb5c524975b1a9b20e802724f
+    m_Address: Mage T3 Fire Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ddef356fa773d47b999f0afeb787cfa2
+    m_Address: Paladin T5 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e153efaf560034ed8bfdc92be9a6c6f7
+    m_Address: Mage T4 Lightning Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e26e99a1f2c051d44bc807756fe25668
+    m_Address: Assets/Resources_moved/Enemies/Skeleton Soldier.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - enemy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3195ae4f0ac1b247997c6ce56bc87e2
+    m_Address: Warrior T3 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3da06798cc3c415baf4c1bb961f4e40
+    m_Address: Warrior T4 Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e84aea44c2b0d9149900b297dcc438d2
+    m_Address: Assets/PolygonDungeon/Prefabs/Items/SM_Item_Potion_02.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebb44c71d5ba042aeb1833f91e6c5307
+    m_Address: Paladin T3 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed0c0c828c2c4ba478d82c99bc97b04c
+    m_Address: Assets/Action RPG Music 1.6/BGM01hero.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed95683192c3d47f095d34d24181c6cd
+    m_Address: Paladin T8 Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eef47c801e6c6234da4b7ec997b1b425
+    m_Address: Paladin T1 Ice Hammer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef72735b9d2303b44ae5152fac6e66e3
+    m_Address: Warrior T2 Ice Sword
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f23d54a7f22b1479bb1f9244820f33bf
+    m_Address: Mage T3 Ice Wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f60bab9d801934b26b11fc1473b049df
+    m_Address: Warrior T8 Axe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa17fbdb5b1ad47ed96953698da45a9d
+    m_Address: Assets/Medieval Weapons Kit Sound FX/Weapon Hits/SkinHit/Skin_Hit4.wav
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - HitSounds
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe5dbe55d79d14ed09880808414eb2b5
+    m_Address: Cleric T3 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: feb61b40477f348a4831bd9792d80ad2
+    m_Address: Cleric T8 Scythe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - loot
+    - playerWeapon
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 295747726be23064e9f87dc0d2c8ae63, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 909ba104192d37f428343713bd81beb2, type: 2}
+    - {fileID: 11400000, guid: 0a8078379599e7047936432769a217be, type: 2}
